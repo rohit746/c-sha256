@@ -1,0 +1,38 @@
+# Compiled binaries
+*.o
+*.a
+*.so
+*.exe
+sha256_test
+test
+
+# Debug files
+*.dSYM/
+*.su
+*.idb
+*.pdb
+
+# Core dumps
+core
+
+# Editor temporary files
+*~
+.*.swp
+.*.swo
+*.tmp
+
+# IDE files
+.vscode/
+.vs/
+*.vcxproj
+*.vcxproj.filters
+*.sln
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
